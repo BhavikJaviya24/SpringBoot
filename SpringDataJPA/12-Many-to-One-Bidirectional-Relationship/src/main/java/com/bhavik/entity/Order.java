@@ -17,8 +17,8 @@ import java.time.LocalDate;
 public class Order {
 
     @Id
-    @SequenceGenerator(name="orderIdGen", sequenceName = "order_seq", allocationSize=1)
-    @GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "orderIdGen")
+    //@SequenceGenerator(name="orderIdGen", sequenceName = "order_seq", allocationSize=1)
+    //@GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "orderIdGen")
     private Long orderId;
 
     private LocalDate datePurchased;

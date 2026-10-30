@@ -58,16 +58,17 @@ public class Runner implements ApplicationRunner {
 //----------------------------------------------------------------------------------------------------------------------------
 
         Customer customer = new Customer();
-        customer.setName("CCC");
+        customer.setName("AAA");
         customer.setPhone(9999999999L);
 
         Order order1 = new Order();
+        order1.setOrderId(101L);
         order1.setDatePurchased(LocalDate.now());
         order1.setOrderStatus(OrderStatus.ORDERED);
-
         order1 = orderService.saveOrder(order1, customer);
 
         Order order2 = new Order();
+        order2.setOrderId(102L);
         order2.setDatePurchased(LocalDate.now());
         order2.setOrderStatus(OrderStatus.DELIVERED);
 
