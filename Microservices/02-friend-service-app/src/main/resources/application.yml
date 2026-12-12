@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: 02-friend-service-app
+  datasource:
+    url: jdbc:postgresql://localhost:5432/friend_db
+    username: root
+    password: root
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+    properties:
+      hibernate:
+        format-sql: true
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8082
